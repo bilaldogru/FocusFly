@@ -2,3 +2,12 @@
 plugins {
     alias(libs.plugins.android.application) apply false
 }
+
+def focusFlyBuildRoot = providers.gradleProperty("focusFlyBuildRoot")
+        .orElse("${System.getProperty("user.home")}/.gradle/focusfly-build/${rootProject.name}")
+        .get()
+
+allprojects { project ->
+    def projectBuildDirName = project.path == ":" ? "root" : project.path.substring(1).replace(":", "-")
+    project.layout.buildDirectory.set(file("${focusFlyBuildRoot}/${projectBuildDirName}"))
+}

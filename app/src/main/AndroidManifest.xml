@@ -17,6 +17,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FocusFly">
         <activity
+            android:name=".HangarActivity"
+            android:exported="false" />
+        <activity
+            android:name=".TicketsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlightPrepActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FlightActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>

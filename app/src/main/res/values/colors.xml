@@ -2,4 +2,34 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="dashboard_bg_start">#FF241336</color>
+    <color name="dashboard_bg_mid">#FF2A1745</color>
+    <color name="dashboard_bg_end">#FF4B2E83</color>
+    <color name="surface_navy">#33241336</color>
+    <color name="surface_navy_alt">#44351D58</color>
+    <color name="glass_card">#33FFFFFF</color>
+    <color name="glass_card_deep">#44DCCEF9</color>
+    <color name="glass_stroke">#00000000</color>
+    <color name="glass_stroke_gold">#00000000</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#DDEAE2F8</color>
+    <color name="text_muted">#B8C8BCE0</color>
+    <color name="accent_lavender">#FFDCCEF9</color>
+    <color name="accent_violet">#FF9B6DFF</color>
+    <color name="accent_lilac_soft">#66FFFFFF</color>
+    <color name="accent_lilac_card">#55DCCEF9</color>
+    <color name="accent_mint_soft">#FFBFD9D2</color>
+    <color name="accent_gold">#FFE7C46B</color>
+    <color name="accent_gold_dark">#FFC28D2A</color>
+    <color name="accent_teal">#FF9B6DFF</color>
+    <color name="accent_teal_dim">#FF6A4BBC</color>
+    <color name="accent_teal_soft">#5539F4DF</color>
+    <color name="route_line">#AA9B6DFF</color>
+    <color name="route_line_start">#33FFFFFF</color>
+    <color name="route_line_end">#CC9B6DFF</color>
+    <color name="progress_track">#332F3040</color>
+    <color name="bottom_nav">#F2241336</color>
+    <color name="danger_pink">#FFFF3366</color>
+    <color name="map_panel_scrim">#E6241336</color>
 </resources>

@@ -1,3 +1,133 @@
 <resources>
     <string name="app_name">FocusFly</string>
+
+    <string name="dashboard_welcome">Bug&#252;n&#252;n u&#231;u&#351; plan&#305;</string>
+    <string name="dashboard_greeting">Merhaba Bilal</string>
+    <string name="dashboard_title">FocusFly</string>
+    <string name="dashboard_subtitle">Bug&#252;n 25 dakikal&#305;k sakin bir u&#231;u&#351; haz&#305;r.</string>
+    <string name="home_subtitle">Odak seans&#305;n&#305; ba&#351;lat, rotan&#305; koru.</string>
+    <string name="dashboard_timer_mode">Pomodoro</string>
+    <string name="dashboard_timer_value">25:00</string>
+    <string name="dashboard_timer_caption">Odak modu beklemede</string>
+    <string name="dashboard_start_focus">Ba&#351;la</string>
+    <string name="home_menu_icon">&#9776;</string>
+    <string name="home_focus_mode">Ders &#199;al&#305;&#351;ma</string>
+    <string name="home_points_value">300 +</string>
+    <string name="home_hero_title">Hemen u&#231;u&#351;a ba&#351;layal&#305;m!</string>
+    <string name="home_hero_subtitle">Sakin bir rota, net bir hedef.</string>
+    <string name="home_streak_chip">&#128293; 0 G&#252;n</string>
+    <string name="home_streak_chip_short">0</string>
+    <string name="home_goal_summary">Hedef\n3 / 5</string>
+    <string name="home_streak_summary">Seri\n12 g&#252;n</string>
+    <string name="home_route_summary">Rota\nIST - ANK</string>
+    <string name="home_summary_title">Bug&#252;n&#252;n &#246;zeti</string>
+    <string name="home_goal_label">G&#252;nl&#252;k hedef</string>
+    <string name="home_goal_value">3 / 5</string>
+    <string name="home_sessions_label">Seans</string>
+    <string name="stats_title">&#304;statistikler</string>
+    <string name="stat_streak_label">Seri</string>
+    <string name="stat_streak_value">12 g&#252;n</string>
+    <string name="stat_xp_label">XP</string>
+    <string name="stat_xp_value">1.250 XP</string>
+    <string name="stat_today_label">Bug&#252;n</string>
+    <string name="stat_today_value">4 / 6 seans</string>
+    <string name="route_title">U&#231;u&#351; rotas&#305;</string>
+    <string name="route_status">Haz&#305;r</string>
+    <string name="route_code_istanbul">IST</string>
+    <string name="route_city_istanbul">&#304;stanbul</string>
+    <string name="route_code_ankara">ANK</string>
+    <string name="route_city_ankara">Ankara</string>
+    <string name="flight_progress_title">U&#231;u&#351; &#304;lerlemesi</string>
+    <string name="flight_progress_value">42%</string>
+    <string name="flight_progress_caption">Hedef rotan&#305;n bug&#252;nk&#252; tamamlama oran&#305;.</string>
+    <string name="quick_features_title">H&#305;zl&#305; Eri&#351;im</string>
+    <string name="feature_pomodoro">Pomodoro</string>
+    <string name="feature_flight">U&#231;u&#351;</string>
+    <string name="feature_progress">&#304;lerleme</string>
+    <string name="feature_habit">Al&#305;&#351;kanl&#305;k</string>
+    <string name="bottom_nav_home">Ana Sayfa</string>
+    <string name="bottom_nav_flight">U&#231;u&#351;</string>
+    <string name="bottom_nav_timer">Zamanlay&#305;c&#305;</string>
+    <string name="bottom_nav_stats">&#304;stat.</string>
+    <string name="bottom_nav_reports">Raporlar</string>
+    <string name="bottom_nav_goals">Hedefler</string>
+    <string name="bottom_nav_profile">Profil</string>
+
+    <string name="flight_tab_title">U&#231;u&#351;</string>
+    <string name="flight_tab_subtitle">Odak s&#252;reni bir rotaya d&#246;n&#252;&#351;t&#252;r. Kalk&#305;&#351; sakin, hedef net.</string>
+    <string name="flight_route_plan">Aktif rota</string>
+    <string name="flight_route_caption">Bug&#252;nk&#252; rota ilerlemesi: &#304;stanbul kalk&#305;&#351;, Ankara var&#305;&#351;.</string>
+    <string name="flight_open_map_button">Harital&#305; u&#231;u&#351;u ba&#351;lat</string>
+    <string name="flight_detail_title">U&#231;u&#351; modu</string>
+    <string name="flight_detail_body">Dakikan&#305; se&#231;, motorlar&#305; ba&#351;lat ve u&#231;a&#287;&#305;n harita &#252;zerinde hedefe ilerlesin.</string>
+    <string name="departure_label">Kalk&#305;&#351;</string>
+    <string name="arrival_label">Var&#305;&#351;</string>
+
+    <string name="stats_tab_title">&#304;statistikler</string>
+    <string name="stats_tab_subtitle">Odak al&#305;&#351;kanl&#305;&#287;&#305;n&#305;n haftal&#305;k kokpit g&#246;r&#252;n&#252;m&#252;.</string>
+    <string name="stats_total_focus_label">Toplam odak</string>
+    <string name="stats_total_focus_value">18s</string>
+    <string name="stats_sessions_label">Tamamlanan</string>
+    <string name="stats_sessions_value">42</string>
+    <string name="stats_total_focus_tile">18s\nToplam odak</string>
+    <string name="stats_sessions_tile">42\nTamamlanan</string>
+    <string name="stats_week_title">Haftal&#305;k ilerleme</string>
+    <string name="stats_week_caption">Bu hafta hedefinin y&#252;zde 68 seviyesi tamamland&#305;.</string>
+    <string name="stats_daily_progress">Bug&#252;n: 4 / 6 seans</string>
+    <string name="stats_streak_summary">Seri: 12 g&#252;n</string>
+
+    <string name="goals_tab_title">Hedefler</string>
+    <string name="goals_tab_subtitle">K&#252;&#231;&#252;k hedefler, daha stabil bir odak rotas&#305;.</string>
+    <string name="goal_daily_title">G&#252;nl&#252;k hedef</string>
+    <string name="goal_daily_caption">5 odak seans&#305;n&#305;n 3 tanesi tamamland&#305;.</string>
+    <string name="goal_daily_card">G&#252;nl&#252;k hedef\n5 seanstan 3 tanesi tamamland&#305;.</string>
+    <string name="goals_milestones_title">Kilometre ta&#351;lar&#305;</string>
+    <string name="goal_weekly_summary">Haftal&#305;k hedef: 20 seanstan 14 tanesi tamamland&#305;.</string>
+    <string name="goal_habit_summary">Odak al&#305;&#351;kanl&#305;&#287;&#305;: her g&#252;n 09:30 kalk&#305;&#351;.</string>
+    <string name="goal_milestone_summary">S&#305;radaki rozet: 50 tamamlanan u&#231;u&#351;.</string>
+
+    <string name="profile_tab_title">Profil</string>
+    <string name="profile_tab_subtitle">Kokpit ayarlar&#305;n ve ki&#351;isel odak alan&#305;n.</string>
+    <string name="profile_initials">BB</string>
+    <string name="profile_name">Bilal</string>
+    <string name="profile_theme_summary">Premium koyu tema, lavanta vurgu ve sakin u&#231;u&#351; dili.</string>
+    <string name="profile_settings">Ayarlar</string>
+    <string name="profile_about">Hakk&#305;nda</string>
+    <string name="profile_motivation">Motivasyon c&#252;mleleri</string>
+
+    <string name="flight_header">FOCUS FLIGHT</string>
+    <string name="flight_motivation_default">U&#231;u&#351; plan&#305;n&#305; yap ve gelece&#287;ine do&#287;ru havalan.</string>
+    <string name="flight_timer_initial">00:00</string>
+    <string name="flight_remaining_label">KALAN MESAFE</string>
+    <string name="flight_distance_label_short">Mesafe</string>
+    <string name="flight_remaining_placeholder">--- Km</string>
+    <string name="flight_passenger_label">HEDEF YOLCU</string>
+    <string name="flight_passenger_placeholder">---</string>
+    <string name="flight_reward_label">ODUL</string>
+    <string name="flight_reward_label_short">Odul</string>
+    <string name="flight_reward_placeholder">---</string>
+    <string name="flight_route_label">Rota</string>
+    <string name="flight_route_code">IST - ANK</string>
+    <string name="flight_minutes_hint">Dk</string>
+    <string name="flight_start_button">U&#199;U&#350;U BA&#350;LAT</string>
+    <string name="flight_map_loading">HAR&#304;TA Y&#220;KLEN&#304;YOR...</string>
+    <string name="flight_cancel_button">&#304;PTAL ET (AC&#304;L &#304;N&#304;&#350;)</string>
+    <string name="flight_engines_starting">MOTORLAR &#199;ALI&#350;IYOR...</string>
+    <string name="flight_wait_for_map">Harita y&#252;kleniyor, l&#252;tfen bekle.</string>
+    <string name="flight_error_empty_duration">L&#252;tfen s&#252;re girin.</string>
+    <string name="flight_error_invalid_duration">L&#252;tfen ge&#231;erli bir dakika de&#287;eri girin.</string>
+    <string name="flight_error_min_duration">S&#252;re en az 1 dakika olmal&#305;.</string>
+    <string name="flight_error_max_duration">S&#252;re 180 dakikay&#305; ge&#231;emez.</string>
+    <string name="flight_complete_message">Harika bir i&#351; &#231;&#305;kard&#305;n! &#350;imdi dinlenme vakti.</string>
+    <string name="flight_cancel_message">Bazen acil ini&#351; gerekir. Haz&#305;r oldu&#287;unda tekrar dene.</string>
+    <string name="flight_km_value">%1$d Km</string>
+
+    <string-array name="flight_quotes">
+        <item>Ba&#351;ar&#305;, her g&#252;n tekrarlanan k&#252;&#231;&#252;k &#231;abalar&#305;n toplam&#305;d&#305;r.</item>
+        <item>&#350;u anki odaklanman, gelecekteki &#246;zg&#252;rl&#252;&#287;&#252;nd&#252;r.</item>
+        <item>Zorluklar seni durdurmak i&#231;in de&#287;il, kim oldu&#287;unu g&#246;stermek i&#231;in var.</item>
+        <item>U&#231;u&#351; modundas&#305;n. D&#305;&#351; d&#252;nyay&#305; sustur, potansiyelini dinle.</item>
+        <item>Ter d&#246;kmeden zirveye &#231;&#305;k&#305;lmaz. Odaklan ve kazan!</item>
+        <item>Gelecekteki sen, &#351;u anki sana te&#351;ekk&#252;r edecek.</item>
+    </string-array>
 </resources>
